@@ -1,0 +1,29 @@
+{
+  "features": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9"],
+  "routes": [
+    "/",
+    "/app",
+    "/app/requests/PA-001",
+    "/app/eligibility",
+    "/app/documents",
+    "/app/copilot",
+    "/app/payer",
+    "/app/appeals",
+    "/app/escalations",
+    "/app/analytics",
+    "/features",
+    "/demo-user",
+    "/demo-admin",
+    "/admin",
+    "/data",
+    "/security",
+    "/architecture",
+    "/presentation",
+    "/pitchdeck",
+    "/audit",
+    "/launch"
+  ],
+  "mobile": true,
+  "time": "2026-12-26T11:24:48.011Z",
+  "errors": []
+}
